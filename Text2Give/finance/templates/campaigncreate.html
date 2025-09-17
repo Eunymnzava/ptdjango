@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a Campaign</title>
+    <link rel="stylesheet" href="{% static 'css/campaign.css' %}">
+</head>
+<body>
+    <div class="campaign-container">
+        <!-- Left section for form -->
+        <div class="campaign-form-section">
+            <h2>Create a Campaign</h2>
+            <form method="POST" class="form">
+                {% csrf_token %}
+                {{ form.non_field_errors }}
+
+                <div class="form-group">
+                    {{ form.name.label_tag }}
+                    {{ form.name }}
+                    {{ form.name.errors }}
+                </div>
+
+                <div class="form-group">
+                    {{ form.description.label_tag }}
+                    {{ form.description }}
+                    {{ form.description.errors }}
+                </div>
+
+                <div class="form-group">
+                    {{ form.start_date.label_tag }}
+                    {{ form.start_date }}
+                    {{ form.start_date.errors }}
+                </div>
+
+                <div class="form-group">
+                    {{ form.end_date.label_tag }}
+                    {{ form.end_date }}
+                    {{ form.end_date.errors }}
+                </div>
+
+                <div class="form-group">
+                    {{ form.goal_amount.label_tag }}
+                    {{ form.goal_amount }}
+                    {{ form.goal_amount.errors }}
+                </div>
+
+                <button type="submit" class="btn btn-primary">Create Campaign</button>
+            </form>
+        </div>
+
+        <!-- Right section for some message or CTA -->
+        <div class="campaign-info-section">
+            <h2>Start a New Campaign</h2>
+            <p>Help us make a difference by creating your own campaign to support causes close to your heart.</p>
+            <button class="btn btn-secondary">Learn More</button>
+        </div>
+    </div>
+</body>
+</html>

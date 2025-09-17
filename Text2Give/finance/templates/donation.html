@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Form</title>
+    <link rel="stylesheet" href="{% static 'css/donation.css' %}">
+</head>
+<body>
+    <div class="donation-container">
+        <div class="donation-form-section">
+            <h2>Make a Donation</h2>
+            <p><a href = "{ url 'viewcampaign'}">Check available campaign.</a></p>
+
+            <form method="post" action="{% url 'donation' %}">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit" class="btn btn-primary">Save and Submit</button>
+            </form>
+        </div>
+        
+        <div class="donation-info-section">
+            <h2>Support a Cause!</h2>
+            <p>Your generous donation can make a big difference. We appreciate your support!</p>
+            <a href="{% url 'loginpage' %}"><button class = "signupButton">Logout</button></a>
+        </div>
+    </div>
+</body>
+</html>

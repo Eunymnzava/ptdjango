@@ -1,0 +1,106 @@
+/* General Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container styling */
+.register-container {
+    display: flex;
+    width: 900px; /* Slightly larger width for better content spacing */
+    height: 500px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Left Side (Register Form Section) */
+.register-form-section {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.register-form-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Form group styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Label above input */
+.form-group label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    width: 100%;
+}
+
+.form-group input::placeholder {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 12px;
+    background-color: #20c997;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #17a589;
+}
+
+/* Right Side (Register Info Section) with rounded corners */
+.register-info-section {
+    width: 50%;
+    background: linear-gradient(135deg, #20c997, #007bff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-top-right-radius: 30px; /* Rounded top right corner */
+    border-bottom-right-radius: 30px; /* Rounded bottom right corner */
+}
+
+.register-info-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.register-info-section p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}

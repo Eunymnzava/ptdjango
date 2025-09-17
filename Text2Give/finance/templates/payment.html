@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Payment</title>
+    <link rel="stylesheet" href="{% static 'css/payment.css' %}">
+</head>
+<body>
+    <div class="container">
+        <div class="payment-form-container">
+            <div class="form-left">
+                <h2>Make a Payment</h2>
+                <form method="post" action="{% url 'payment' %}">
+                    {% csrf_token %}
+                    {{ form.as_p }}
+                    <button type="submit" class="btn btn-primary">Submit Donation</button>
+                </form>
+            </div>
+            <div class="form-right">
+                <h2>Support a Cause!</h2>
+                <p>Your contribution helps drive change. Every donation, big or small, makes an impact. Thank you for your generosity!</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

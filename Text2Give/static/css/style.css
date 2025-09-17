@@ -1,0 +1,129 @@
+/* General Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container styling */
+.login-signup-container {
+    display: flex;
+    width: 800px; /* Slightly larger width for better content spacing */
+    height: 500px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Left Side (Login Section) */
+.login-section {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-section h2 {
+    font-size: 10px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.login-section p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    border-radius: 20px;
+}
+
+form input::placeholder {
+    color: #aaa;
+    font-size: 14px;
+}
+
+a {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Login button styling */
+#loginButton {
+    padding: 10px 0;
+    background-color: #20c997;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+#loginButton:hover {
+    background-color: #17a589;
+}
+
+/* Right Side (Signup Section) */
+.signup-section {
+    width: 50%;
+    background: linear-gradient(135deg, #20c997, #007bff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.signup-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.signup-section p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Sign-up button styling */
+#signupButton {
+    padding: 12px 40px;
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#signupButton:hover {
+    background-color: white;
+    color: #007bff;
+}

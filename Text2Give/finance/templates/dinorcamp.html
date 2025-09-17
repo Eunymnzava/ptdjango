@@ -1,0 +1,10 @@
+<!-- templates/campaign_users.html -->
+<h2>Users in {{ campaign.name }}</h2>
+<ul>
+    {% for user in users %}
+    <li>{{ user.username }} ({{ user.email }})</li>
+    {% empty %}
+    <li>No users have signed into this campaign yet.</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'campaign_list' %}">Back to Campaign List</a>
